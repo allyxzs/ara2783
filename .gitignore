@@ -1,0 +1,21 @@
+# Local-first guide data — never commit routes, locations or guest exports
+*.local.json
+*-export.json
+exports/
+routes/
+field-notes/
+photos/
+*.gpx
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+.env
+.env.*
